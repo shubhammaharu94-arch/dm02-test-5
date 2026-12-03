@@ -1,0 +1,6 @@
+{
+  "name": "Rare Nail & Beauty",
+  "description": "Bespoke nail artistry, virtual shade studio, online booking, loyalty rewards, and verified client gallery at Rare Nail & Beauty.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
